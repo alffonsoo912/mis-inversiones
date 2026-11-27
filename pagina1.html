@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis Inversiones</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <h1>Mi INVERSIONES</h1>
+
+   
+    <div id="datosgenerales">
+
+<div id="tarjeta">
+<h2>Capital Invertido</h2>
+<p><span id="capitalinvertido">0</span>€</p>
+</div>
+
+<div id="tarjeta">
+<h2>Beneficio</h2>
+<p><span id="beneficio">0</span>€</p>
+</div>
+
+<div id="tarjeta">
+<h2>Rentabilidad</h2>
+<p><span id="rentabilidad">0</span>%</p>
+</div>
+
+</div>
+
+
+
+<div id="registraroperacion">
+<h2 id="registrar">Registrar Operación</h2>
+
+<div id="datosoperacion">
+<input type="text" id="nombreempresa" placeholder="Empresa">
+<select  id="operacion">
+
+    <option value="compra">Compra</option>
+    <option value="venta">Venta</option>
+</select>
+<input type="date" id="fechaoperacion">
+<input type="number" id="cantidad" placeholder="Cantidad" step="0.01">
+<input type="number"  id="precioaccion" placeholder="Precio por acción (€)" step="0.01">
+<input type="number" id="comisiones" placeholder="Comisiones (€)" step="0.01">
+<input type="button" id="añadir" value="+ Añadir Operación">
+
+</div>
+
+</div>
+
+<div>
+    <h2>Mi cartera</h2>
+    <div id="carteraposiciones"></div>
+</div>
+
+
+
+
+<div id="historialoperaciones">
+<h3 id="historial">Historial de Operaciones</h3>
+
+
+
+<div id="filtros">
+
+    <select id="filtroempresa">
+        <option value="todas">Todas las empresas</option>
+    </select>
+
+    <select id="filtroaño">
+        <option value="todos">Todos los años</option>
+    </select>
+
+</div>
+
+
+
+
+<div id="tituloshistorial">
+<h4>Fecha</h4>
+<h4>Empresa</h4>
+<h4>Tipo</h4>
+<h4>Cantidad</h4>
+<h4>Precio (€)</h4>
+<h4>Comisiones (€)</h4>
+<h4>Total (€)</h4>
+<h4>Beneficio</h4>
+<h4 id="papeleratitulo">🗑️</h4>
+
+
+</div>
+
+<ul id="listaoperaciones"></ul>
+
+
+</div>
+
+<script src="scripts.js"></script>
+</body>
+</html>

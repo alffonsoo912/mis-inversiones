@@ -1,0 +1,261 @@
+body{
+padding-inline: 15px;
+background-color: white;
+font-family: arial;
+}
+
+h1{
+    width: 600px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: rgb(2, 2, 97);
+    color: white;
+    text-align: center;
+    border-radius: 20px;
+}
+
+
+#datosgenerales{
+   display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#tarjeta{
+    border: solid rgba(56, 10, 224, 0.082) 0.5px;
+    border-radius: 20px;
+    width: 100%;
+    margin-inline: 10px;
+    margin-bottom: 30px;
+    padding-inline: 10px;
+    text-align: center;
+    background-color: rgba(68, 130, 172, 0.486) ;
+
+}
+
+p{
+
+font-size: 50px;
+}
+
+#registraroperacion{
+    
+    margin-bottom: 30px;
+    margin-inline: 10px;
+    border: solid rgba(128, 128, 128, 0.288) 0.5px ;
+    border-radius: 20px;
+    padding: 0px;
+}
+
+
+#registrar{
+    border: solid;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    margin: -3px;
+    margin-bottom: 20px;
+    padding: 15px;
+    background-color: rgb(2, 2, 97) ;
+    color: white;
+    
+}
+
+#datosoperacion{
+
+      display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    margin: 30px;
+    
+}
+
+input, select{
+ border: solid rgba(49, 49, 49, 0.288) 1px ;
+border-radius: 8px;
+width: 200px;
+height: 30px;
+padding-inline: 10px;
+
+}
+
+#añadir{
+
+    background-color: green;
+    height: 50px;
+    width: 150px;
+    color: white;
+}
+
+
+
+#historialoperaciones{
+
+    margin-inline: 10px;
+    border: solid rgba(128, 128, 128, 0.288) 0.5px ;
+    border-radius: 20px;
+    padding: 0px;
+
+}
+
+#historial{
+
+  border: solid;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    margin: -3px;
+    
+    padding: 15px;
+    background-color: rgb(2, 2, 97) ;
+    color: white;
+    
+
+
+}
+
+#tituloshistorial{
+    display: grid;
+    grid-template-columns: repeat(9, 1fr);
+    align-items: center;
+
+}
+
+h4{
+    margin: 0px;
+    padding: 15px;
+    border: solid rgba(128, 128, 128, 0.288) 0.5px ;
+    width: 100%;
+    background-color: rgb(206, 204, 204);
+    text-align: center;
+
+    
+}
+#papeleratitulo{
+    height: 18px;
+    width:175px ;
+}
+
+#listaoperaciones li {
+
+    display: grid;
+    grid-template-columns: repeat(9, 1fr);
+    text-align: center;
+
+   
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    color: #343b49;
+    padding: 15px 0;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+
+#listaoperaciones li span {
+    letter-spacing: 0.2px;
+}
+
+.botoneliminar{
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 50%;
+    margin: auto;
+    
+}
+
+
+
+
+
+#carteraposiciones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin: 20px 10px 30px;
+}
+
+#carteraposiciones > div {
+    border: solid rgba(128, 128, 128, 0.288) 1px;
+    border-radius: 20px;
+    width: 220px;
+    padding: 20px;
+    background-color: rgba(68, 130, 172, 0.15);
+    text-align: center;
+}
+
+#carteraposiciones h3 {
+    background-color: rgb(2, 2, 97);
+    color: white;
+    padding: 12px;
+    margin: -20px -20px 20px;
+    border-top-left-radius: 19px;
+    border-top-right-radius: 19px;
+}
+
+#carteraposiciones p {
+    font-size: 18px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-weight: 500;
+    color: #343b49;
+    margin: 15px 0;
+}
+
+
+
+
+
+
+
+
+
+
+/* FILTROS DEL HISTORIAL */
+
+#filtros {
+    display: flex;
+    gap: 15px;
+    margin: 20px 0;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+#filtros select {
+    box-sizing: border-box;
+    height: 45px;
+    min-width: 190px;
+    padding: 0 35px 0 12px;
+
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    line-height: normal;
+
+    color: #333;
+    background-color: white;
+
+    border: 1px solid #ccc;
+    border-radius: 8px;
+
+    cursor: pointer;
+    outline: none;
+    appearance: auto;
+}
+
+#filtros select:focus {
+    border-color: #3478f6;
+}
+
+/* MÓVILES */
+
+@media (max-width: 600px) {
+    #filtros {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    #filtros select {
+        width: 100%;
+    }
+}
