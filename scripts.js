@@ -548,7 +548,7 @@ function mostrarcartera(){
         div.appendChild(titulo);
 
         let acciones = document.createElement("p");
-        acciones.textContent = "Acciones" +  "   -   " + empresa.acciones
+      acciones.textContent = "Acciones" + "   -   " + empresa.acciones.toFixed(2)
         div.appendChild(acciones);
 
         let preciomedio = document.createElement("p");
