@@ -1,4 +1,3 @@
-
 let empresa = document.getElementById("nombreempresa");
 let categoria = document.getElementById("operacion");
 let fecha = document.getElementById("fechaoperacion")
@@ -135,6 +134,8 @@ filtroanio.addEventListener("change", mostrararray);
 
 añadir.addEventListener("click",function(){
 
+console.log("ESTOY EJECUTANDO ESTE ARCHIVO");
+
 if (
     empresa.value.trim() === "" ||
     fecha.value === "" ||
@@ -185,10 +186,13 @@ if (
             alert("No tienes suficientes acciones para realizar esta venta");
             return;
         }else{
-            let compras = obtenercompras(invertir.empresa);
-           invertir.coste =  procesarventa(compras, invertir.cantidad);
-           invertir.ingresos = invertir.cantidad * invertir.precio - invertir.comisiones;
-           invertir.beneficio = invertir.ingresos - invertir.coste
+           let compras = obtenercompras(invertir.empresa);
+invertir.coste = procesarventa(compras, invertir.cantidad);
+
+console.log("VENTA:", invertir);
+
+invertir.ingresos = invertir.cantidad * invertir.precio - invertir.comisiones;
+invertir.beneficio = invertir.ingresos - invertir.coste;
 
         }
     }
@@ -234,19 +238,22 @@ actualizardatos();
 
 
 function calculartotalcompras(){
-
-    let totalcompras = 0;
+    let total = 0;
 
     micartera.forEach(function(invertir){
 
         if(invertir.categoria === "compra"){
-
-            totalcompras += invertir.total;
+            total += invertir.cantidad * invertir.precio;
+            total += invertir.comisiones;
         }
-       
-    })
- return totalcompras;
 
+        if(invertir.categoria === "venta"){
+            total -= invertir.coste;
+        }
+
+    });
+
+    return total;
 }
 
 
@@ -457,6 +464,7 @@ function recalcularcantidades() {
 
             let compras = obtenercompras(invertir.empresa);
           invertir.coste = procesarventa(compras, invertir.cantidad);
+          console.log("VENTA:", invertir);
           invertir.ingresos = invertir.cantidad * invertir.precio - invertir.comisiones
           invertir.beneficio = invertir.ingresos - invertir.coste;
         }
